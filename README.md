@@ -8,19 +8,7 @@ My years-long grind through data science — Python fundamentals → data wrangl
 
 \## Contents
 
-| Folder | Topics |
-
-|--------|--------|
-
-| `01\_python\_basics/` | Syntax, loops, functions, OOP |
-
-| `02\_data\_manipulation/` | Pandas, NumPy |
-
-| `03\_visualization/` | Matplotlib, Seaborn |
-
-| `04\_ml\_algorithms/` | Regression, classification, clustering |
-
-| `05\_time\_series/` | ARIMA, SARIMA, Prophet, deep learning TS |
+Hands-on DA/ML/DL on several Topics 
 
 
 
